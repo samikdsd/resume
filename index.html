@@ -283,18 +283,8 @@ a.c-v:hover{color:#B9C6FF;border-color:#B9C6FF}
 @keyframes tIn{from{opacity:0;transform:translateY(14px)}}
 @keyframes tOut{to{opacity:0;transform:translateY(10px)}}
 
-/* ---------- PDF-оверлей ---------- */
-#pdfOverlay{position:fixed;inset:0;z-index:400;display:none;place-items:center;background:rgba(247,244,238,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:24px}
-#pdfOverlay.on{display:grid}
-.pdf-overlay-card{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;box-shadow:0 20px 60px rgba(20,22,26,.18);max-width:420px}
-.pdf-spinner{width:26px;height:26px;border-radius:50%;border:3px solid var(--line2);border-top-color:var(--blue);animation:spin .8s linear infinite;flex:none}
-.pdf-overlay-t{font-weight:600;font-size:15px}
-.pdf-overlay-d{font-size:12.5px;color:var(--meta);line-height:1.5;margin-top:2px}
-body.pdf-busy{overflow:hidden}
-
-/* ---------- PDF ---------- */
+/* ---------- PDF (печатный лист) ---------- */
 #pdfSheet{position:absolute;left:-10000px;top:0;width:794px;background:#FFFFFF;color:#16181D;font-family:'Inter',Arial,sans-serif;z-index:-1}
-.html2pdf__overlay .html2pdf__container{left:0!important;right:auto!important;margin:0!important}
 #pdfSheet *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .p-page{padding:46px 50px}
 .p-head{display:flex;gap:20px;align-items:flex-start}
@@ -420,7 +410,7 @@ body.pdf-busy{overflow:hidden}
     </nav>
     <div class="nav-act">
       <button class="ibtn js-copy-link" title="Скопировать ссылку на резюме" aria-label="Скопировать ссылку"><svg class="ic"><use href="#i-link"/></svg></button>
-      <button class="btn btn-solid btn-sm js-pdf"><svg class="ic pdf-ico"><use href="#i-dl"/></svg><span class="pdf-txt">Скачать PDF</span></button>
+      <a class="btn btn-solid btn-sm" href="assets/Didukh_Ivan_Project_Manager.pdf" download="Didukh_Ivan_Project_Manager.pdf"><svg class="ic"><use href="#i-dl"/></svg>Скачать PDF</a>
       <button id="burger" aria-label="Меню" aria-expanded="false"><svg class="ic" id="burgerIco"><use href="#i-burger"/></svg></button>
     </div>
   </div>
@@ -433,7 +423,7 @@ body.pdf-busy{overflow:hidden}
   <a class="nav-link" href="#education">Образование</a>
   <a class="nav-link" href="#contact">Контакты</a>
   <div class="mm-actions">
-    <button class="btn btn-solid btn-sm js-pdf"><svg class="ic pdf-ico"><use href="#i-dl"/></svg><span class="pdf-txt">Скачать PDF</span></button>
+    <a class="btn btn-solid btn-sm" href="assets/Didukh_Ivan_Project_Manager.pdf" download="Didukh_Ivan_Project_Manager.pdf"><svg class="ic"><use href="#i-dl"/></svg>Скачать PDF</a>
     <button class="btn btn-line btn-sm js-copy-link"><svg class="ic"><use href="#i-link"/></svg>Ссылка</button>
   </div>
 </nav>
@@ -455,7 +445,7 @@ body.pdf-busy{overflow:hidden}
         <span class="mchip">Удалённо · полная занятость</span>
       </div>
       <div class="hero-cta">
-        <button class="btn btn-solid js-pdf"><svg class="ic pdf-ico"><use href="#i-dl"/></svg><span class="pdf-txt">Скачать PDF</span></button>
+        <a class="btn btn-solid" href="assets/Didukh_Ivan_Project_Manager.pdf" download="Didukh_Ivan_Project_Manager.pdf"><svg class="ic"><use href="#i-dl"/></svg>Скачать PDF</a>
         <a class="btn btn-line" href="#contact">Связаться</a>
         <button class="btn btn-line js-copy-link"><svg class="ic"><use href="#i-link"/></svg>Скопировать ссылку</button>
       </div>
@@ -662,7 +652,7 @@ body.pdf-busy{overflow:hidden}
           <a class="btn btn-paper" href="tel:+375259610175"><svg class="ic"><use href="#i-phone"/></svg>Позвонить</a>
           <a class="btn btn-oline" href="mailto:vania451n@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>Написать</a>
           <button class="btn btn-oline js-copy-link"><svg class="ic"><use href="#i-link"/></svg>Скопировать ссылку</button>
-          <button class="btn btn-oline js-pdf"><svg class="ic pdf-ico"><use href="#i-dl"/></svg><span class="pdf-txt">Скачать PDF</span></button>
+          <a class="btn btn-oline" href="assets/Didukh_Ivan_Project_Manager.pdf" download="Didukh_Ivan_Project_Manager.pdf"><svg class="ic"><use href="#i-dl"/></svg>Скачать PDF</a>
           <button class="btn btn-oline js-share"><svg class="ic"><use href="#i-share"/></svg>Поделиться</button>
         </div>
       </div>
@@ -683,17 +673,7 @@ body.pdf-busy{overflow:hidden}
 
 <div id="toasts" role="status" aria-live="polite"></div>
 
-<div id="pdfOverlay" role="status" aria-live="polite" aria-hidden="true">
-  <div class="pdf-overlay-card">
-    <div class="pdf-spinner" aria-hidden="true"></div>
-    <div>
-      <div class="pdf-overlay-t">Готовим PDF</div>
-      <div class="pdf-overlay-d">Собираем резюме в один файл — это займёт пару секунд.</div>
-    </div>
-  </div>
-</div>
-
-<!-- PDF -->
+<!-- PDF (печатный лист для Ctrl+P) -->
 <div id="pdfSheet" aria-hidden="true">
   <div class="p-page">
     <div class="p-head">
@@ -965,74 +945,6 @@ document.addEventListener("DOMContentLoaded",function(){
   }
 });
 
-/* PDF */
-var pdfBusy=false;
-function setPdfBusy(on){
-  $$(".js-pdf").forEach(function(b){
-    var t=b.querySelector(".pdf-txt");
-    if(on){if(t){b.dataset.txt=t.textContent;t.textContent="Готовим…"}b.classList.add("busy");b.disabled=true}
-    else{if(t&&b.dataset.txt)t.textContent=b.dataset.txt;b.classList.remove("busy");b.disabled=false}
-  });
-}
-var pdfLibPromise=null;
-function loadPdfLib(){
-  if(window.html2pdf)return Promise.resolve();
-  if(pdfLibPromise)return pdfLibPromise;
-  pdfLibPromise=new Promise(function(resolve,reject){
-    var s=document.createElement("script");
-    s.src="assets/html2pdf.bundle.min.js";
-    s.async=true;
-    s.onload=function(){window.html2pdf?resolve():reject(new Error("no lib"))};
-    s.onerror=function(){reject(new Error("load fail"))};
-    document.head.appendChild(s);
-  });
-  pdfLibPromise.catch(function(){pdfLibPromise=null});
-  return pdfLibPromise;
-}
-function exportPdf(){
-  if(pdfBusy)return;pdfBusy=true;setPdfBusy(true);
-  var sheet=$("#pdfSheet"),overlay=$("#pdfOverlay"),scrollY=window.scrollY||0;
-  var done=function(){
-    pdfBusy=false;setPdfBusy(false);
-    overlay.classList.remove("on");overlay.setAttribute("aria-hidden","true");
-    document.body.classList.remove("pdf-busy");
-  };
-  function showSheet(){
-    sheet.style.position="static";
-    sheet.style.left="auto";
-    sheet.style.top="auto";
-    sheet.style.zIndex="1";
-    void sheet.offsetWidth;
-  }
-  function hideSheet(){
-    sheet.style.position="";
-    sheet.style.left="";
-    sheet.style.top="";
-    sheet.style.zIndex="";
-  }
-  document.body.classList.add("pdf-busy");
-  overlay.classList.add("on");
-  overlay.setAttribute("aria-hidden","false");
-  var fontsReady=(document.fonts&&document.fonts.ready)?document.fonts.ready:Promise.resolve();
-  Promise.all([fontsReady,loadPdfLib()]).then(function(){
-    showSheet();
-    return window.html2pdf().set({
-      margin:0,filename:"Didukh_Ivan_Project_Manager.pdf",
-      image:{type:"jpeg",quality:0.96},
-      html2canvas:{scale:2,useCORS:true,backgroundColor:"#ffffff",windowWidth:794,scrollX:0,scrollY:0},
-      jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},
-      pagebreak:{mode:["legacy"]}
-    }).from(sheet).save().then(function(){window.toast("PDF сохранён")});
-  }).catch(function(){
-    window.toast("Не удалось собрать PDF — откроется печать","info");
-    setTimeout(function(){window.print()},450);
-  }).then(function(){hideSheet();window.scrollTo(0,scrollY);done()},function(){hideSheet();window.scrollTo(0,scrollY);done()});
-}
-$$(".js-pdf").forEach(function(b){
-  b.addEventListener("click",exportPdf);
-  b.addEventListener("pointerenter",loadPdfLib,{once:true});
-  b.addEventListener("focus",loadPdfLib,{once:true});
-});
 })();
 </script>
 </body>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Дидух Иван — менеджер проектов. Резюме</title>
+<meta name="author" content="Дидух Иван">
+<meta name="description" content="Резюме: Дидух Иван, менеджер проектов. 6 лет 8 месяцев управления командами, бюджетами и сроками.">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+@page{size:A4;margin:0}
+:root{
+  --ink:#16181D; --ink2:#23262C; --muted:#565A62; --meta:#6E7278;
+  --line:#E3DFD4; --line2:#D4CFC2;
+  --blue:#2743C9; --bronze:#A8762B; --teal:#0E7A6D; --teal-soft:#E7F2EF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Inter',Arial,sans-serif;color:var(--ink);background:#EDE9DF;font-size:9.2pt;line-height:1.55}
+a{color:var(--blue);text-decoration:none}
+.page{width:210mm;height:297mm;padding:12mm 14mm 18mm;background:#fff;position:relative;overflow:hidden;page-break-after:always;margin:0 auto}
+.page:last-child{page-break-after:auto}
+@media screen{body{padding:18px 0}.page{box-shadow:0 12px 40px rgba(20,22,26,.16);margin-bottom:18px}}
+@media print{html,body{background:#fff}.page{box-shadow:none;margin:0}}
+
+/* header */
+.head{display:flex;gap:6mm;align-items:flex-start}
+.photo{width:24mm;height:30mm;border-radius:2mm;overflow:hidden;border:1px solid var(--line2);flex:none;background:#fff}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.head-main{flex:1;min-width:0}
+.eyebrow{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:6.8pt;letter-spacing:.16em;text-transform:uppercase;color:var(--meta)}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:27pt;line-height:1.04;letter-spacing:-.01em;margin:1.8mm 0 1.2mm}
+.role{font-size:9.6pt;font-weight:600;color:var(--ink2)}
+.role span{color:var(--meta);font-weight:500}
+.contacts{margin-top:2.8mm;font-size:8.3pt;line-height:1.7;color:var(--muted)}
+.contacts b{color:var(--ink);font-weight:600}
+.contacts a{color:var(--blue);font-weight:600;border-bottom:1px solid rgba(39,67,201,.28)}
+.chip{display:inline-flex;align-items:center;gap:1.5mm;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:6.4pt;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);background:var(--teal-soft);border:1px solid #CBE2DC;border-radius:99px;padding:.9mm 2.4mm;margin-top:1.8mm}
+.chip i{width:1.4mm;height:1.4mm;border-radius:50%;background:var(--teal)}
+.qr{width:25mm;flex:none;text-align:center}
+.qr img{width:25mm;height:25mm;border:1px solid var(--line);border-radius:1.5mm;padding:1mm;background:#fff}
+.qr div{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:5.8pt;line-height:1.5;color:var(--meta);margin-top:1.3mm}
+.qr a{color:var(--meta)}
+.rule{height:2px;background:var(--ink);margin:4.6mm 0 1px}
+.rule2{height:1px;background:var(--line);margin-bottom:4.6mm}
+
+/* sections */
+.section{margin-top:4.2mm}
+.sec-h{display:flex;align-items:center;gap:3mm;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:2.4mm}
+.sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+.sec-n{color:var(--meta);font-size:6.4pt}
+.lead{font-family:'Playfair Display',Georgia,serif;font-size:10.8pt;line-height:1.46;color:var(--ink)}
+p{color:#3E424A}
+.p-p{font-size:8.7pt;line-height:1.58;color:#3E424A}
+
+/* facts */
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 9mm;margin-top:.6mm}
+.fact{display:flex;gap:2mm;align-items:baseline;font-size:8.2pt;padding:1.3mm 0;border-bottom:1px solid #EEEAE1}
+.fact b{color:var(--ink);font-weight:600;flex:none}
+.fact span{color:var(--muted)}
+.fact .yes{color:var(--teal);font-weight:500}
+
+/* jobs */
+.job{margin-top:.4mm}
+.job-top{display:flex;justify-content:space-between;gap:4mm;align-items:baseline}
+.job-title{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:13.2pt;line-height:1.2}
+.job-period{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:6.6pt;letter-spacing:.08em;text-transform:uppercase;color:var(--meta);white-space:nowrap}
+.job-org{font-size:8.7pt;font-weight:600;color:var(--bronze);margin-top:.4mm}
+.job-org.blue{color:var(--blue)}
+.job-org a{color:inherit;border-bottom:1px solid rgba(39,67,201,.35)}
+.job-list{list-style:none;margin:2.3mm 0 0}
+.job-list li{position:relative;padding-left:4.4mm;font-size:8.5pt;line-height:1.5;color:#3E424A;margin-bottom:1.1mm}
+.job-list li::before{content:"—";position:absolute;left:0;top:0;color:var(--line2);font-weight:600}
+.job-result{margin-top:2.3mm;font-size:8.3pt;line-height:1.5;background:var(--teal-soft);border:1px solid #CBE2DC;border-radius:1.4mm;padding:1.9mm 3mm;color:#0E5A50;font-weight:600}
+.job-result b{font-weight:600}
+
+/* tools / competencies */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 9mm;margin-top:.6mm}
+.row{display:flex;gap:2.5mm;align-items:baseline;font-size:8.3pt;padding:1.25mm 0;border-bottom:1px solid #EEEAE1}
+.row b{font-weight:600;color:var(--ink2);flex:none}
+.row span{color:var(--meta)}
+.row .n{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:6.4pt;color:var(--meta);min-width:4mm}
+.row .t{font-weight:500;color:var(--ink2)}
+
+/* continuation + closing */
+.continuation{display:flex;justify-content:space-between;gap:6mm;align-items:baseline;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:6.4pt;letter-spacing:.12em;text-transform:uppercase;color:var(--meta);padding-bottom:2.2mm;border-bottom:1px solid var(--line)}
+.continuation b{color:var(--ink);font-weight:500}
+.page-2 .section{margin-top:5.2mm}
+.cta{margin-top:7mm;background:#14161A;color:#F7F4EE;border-radius:2mm;padding:5.5mm 6mm 5mm;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-8mm;top:-10mm;width:42mm;height:42mm;border:1px solid rgba(247,244,238,.12);border-radius:50%}
+.cta-k{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:6.2pt;letter-spacing:.16em;text-transform:uppercase;color:#8FA0E8;margin-bottom:1.6mm}
+.cta-h{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:15pt;line-height:1.15;color:#F7F4EE}
+.cta-h em{font-style:italic;font-weight:500}
+.cta-p{font-size:8.2pt;line-height:1.5;color:#A6AAB2;margin-top:1.4mm;max-width:120mm}
+.cta-links{display:flex;flex-wrap:wrap;gap:1.5mm 5mm;margin-top:3.2mm;font-size:8.4pt;font-weight:600}
+.cta-links a{color:#F7F4EE;border-bottom:1px solid rgba(247,244,238,.35);padding-bottom:.3mm}
+.cta-links a:hover{color:#B9C6FF}
+
+/* footer */
+.pager{position:absolute;left:14mm;right:14mm;bottom:7mm;display:flex;justify-content:space-between;gap:4mm;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:6.3pt;letter-spacing:.08em;text-transform:uppercase;color:#8A8E96;border-top:1px solid var(--line);padding-top:2mm}
+.pager a{color:#8A8E96}
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<section class="page">
+  <header class="head">
+    <div class="photo"><img src="assets/photo.jpg" alt="Дидух Иван"></div>
+    <div class="head-main">
+      <div class="eyebrow">Резюме · Project Manager</div>
+      <h1>Дидух Иван</h1>
+      <div class="role">Менеджер проектов <span>/ Project Manager</span></div>
+      <div class="contacts">
+        <b><a href="tel:+375259610175">+375 (25) 961-01-75</a></b> · <a href="mailto:vania451n@gmail.com">vania451n@gmail.com</a><br>
+        Быхов, Беларусь · 22 года (02.04.2004) · UTC+3<br>
+        Удалённо · полная занятость
+      </div>
+      <span class="chip"><i></i>Открыт к предложениям</span>
+    </div>
+    <div class="qr">
+      <img src="assets/qr-resume.png" alt="QR-код на онлайн-резюме">
+      <div>Онлайн-версия<br><a href="https://samikdsd.github.io/resume/">samikdsd.github.io/resume</a></div>
+    </div>
+  </header>
+  <div class="rule"></div><div class="rule2"></div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">01</span>Профиль</div>
+    <p class="p-p">Менеджер с практическим опытом организации работы команд, управления проектами и ресурсами — 6 лет 8 месяцев. Имею опыт руководства частными лагерями: координировал сотрудников, распределял задачи, контролировал выполнение работ, занимался закупками и управлением бюджетом. Развиваюсь в управлении IT-проектами: применяю управленческий опыт, осваиваю профессиональные инструменты и помогаю командам достигать поставленных результатов. Запустил собственный цифровой продукт Easy QR — от идеи до работающего сайта.</p>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">02</span>Ключевые факты</div>
+    <div class="facts">
+      <div class="fact"><b>Гражданство:</b><span>Беларусь</span></div>
+      <div class="fact"><b>Право на работу:</b><span>Беларусь, Казахстан, Россия</span></div>
+      <div class="fact"><b>Формат:</b><span>удалённо, полная занятость</span></div>
+      <div class="fact"><b>Командировки:</b><span>не готов</span></div>
+      <div class="fact"><b>Самозанятость:</b><span class="yes">есть</span></div>
+      <div class="fact"><b>Медкнижка:</b><span class="yes">есть</span></div>
+      <div class="fact"><b>Язык:</b><span>русский — родной</span></div>
+      <div class="fact"><b>Образование:</b><span>высшее, МДАБ · 2024</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">03</span>Опыт работы — 6 лет 8 месяцев</div>
+    <div class="job">
+      <div class="job-top">
+        <div>
+          <div class="job-title">Директор частного лагеря</div>
+          <div class="job-org">Частный лагерь</div>
+        </div>
+        <div class="job-period">Май 2020 — настоящее время</div>
+      </div>
+      <ul class="job-list">
+        <li>Организация и координация работы лагерей; контроль ежедневных рабочих процессов</li>
+        <li>Руководство командой сотрудников и распределение обязанностей</li>
+        <li>Постановка задач, контроль сроков и качества их выполнения</li>
+        <li>Планирование бюджета и контроль расходов</li>
+        <li>Организация закупок, поиск поставщиков и взаимодействие с подрядчиками</li>
+        <li>Распределение ресурсов в зависимости от текущих потребностей</li>
+        <li>Решение организационных и нестандартных ситуаций</li>
+        <li>Коммуникация с клиентами и решение возникающих вопросов</li>
+        <li>Организация взаимодействия между сотрудниками для достижения общих целей</li>
+      </ul>
+      <div class="job-result">Результат: команда работает как система — задачи, сроки и бюджет под контролем каждый день.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">04</span>Инструменты</div>
+    <div class="cols">
+      <div class="row"><span class="t">Miro</span><span>— доски и воркшопы</span></div>
+      <div class="row"><span class="t">Google Docs</span><span>— документы и ТЗ</span></div>
+      <div class="row"><span class="t">Google Sheets</span><span>— таблицы и бюджеты</span></div>
+      <div class="row"><span class="t">Asana</span><span>— задачи и спринты</span></div>
+      <div class="row"><span class="t">Atlassian Jira</span><span>— трекинг и бэклог</span></div>
+      <div class="row"><span class="t">ChatGPT</span><span>— вспомогательные задачи</span></div>
+      <div class="row"><span class="t">Kanban</span><span>— визуализация потока</span></div>
+    </div>
+  </div>
+
+  <div class="pager"><span>Дидух Иван · Резюме</span><span>11 декабря 2026</span><span>1 / 2</span></div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<section class="page page-2">
+  <div class="continuation">
+    <span><b>Дидух Иван</b> · Менеджер проектов</span>
+    <span>Резюме · 2026</span>
+  </div>
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">05</span>Опыт работы · продолжение</div>
+    <div class="job">
+      <div class="job-top">
+        <div>
+          <div class="job-title">Основатель / Менеджер цифрового продукта</div>
+          <div class="job-org blue">Easy QR — собственный цифровой проект · <a href="https://easy-qr.uk/">easy-qr.uk</a></div>
+        </div>
+        <div class="job-period">Октябрь 2026 — Декабрь 2026</div>
+      </div>
+      <ul class="job-list">
+        <li>Разработка собственного веб-продукта от идеи до запуска</li>
+        <li>Формирование концепции и требований, проектирование структуры сайта и пользовательских сценариев</li>
+        <li>Определение функциональности и организация разработки</li>
+        <li>Работа над интерфейсом, тестирование и устранение ошибок</li>
+        <li>Настройка домена, хостинга и технической инфраструктуры</li>
+        <li>SEO-оптимизация и подготовка проекта к продвижению</li>
+      </ul>
+      <div class="job-result">Результат: работающий сайт easy-qr.uk — полный цикл создания веб-продукта с нуля за 3 месяца.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">06</span>Образование</div>
+    <p class="p-p"><b>2024 · МДАБ</b> — высшее образование.</p>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">07</span>Компетенции</div>
+    <div class="cols">
+      <div class="row"><span class="n">01</span><span class="t">Управление командой</span></div>
+      <div class="row"><span class="n">02</span><span class="t">Управление проектами</span></div>
+      <div class="row"><span class="n">03</span><span class="t">Постановка задач</span></div>
+      <div class="row"><span class="n">04</span><span class="t">Управление сроками</span></div>
+      <div class="row"><span class="n">05</span><span class="t">Бюджетирование</span></div>
+      <div class="row"><span class="n">06</span><span class="t">Деловая переписка</span></div>
+      <div class="row"><span class="n">07</span><span class="t">Управление конфликтами</span></div>
+      <div class="row"><span class="n">08</span><span class="t">Организаторские навыки</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">08</span>Языки</div>
+    <p class="p-p">Русский — родной. Деловая переписка и коммуникация.</p>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">09</span>Ключевые результаты</div>
+    <ul class="job-list">
+      <li>6 лет 8 месяцев управленческого опыта — команды, бюджеты и сроки под контролем.</li>
+      <li>Запуск собственного цифрового продукта Easy QR с нуля за 3 месяца — от концепции до SEO.</li>
+      <li>Операционное руководство частными лагерями: процессы, закупки, клиенты и команда.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="sec-h"><span class="sec-n">10</span>Обо мне</div>
+    <p class="p-p">Умею ставить задачи, распределять ответственность и ресурсы, контролировать процессы и доводить начатое до результата. За несколько лет руководящей работы научился находить общий язык с людьми, решать организационные вопросы и работать в условиях меняющихся задач. Хочу развиваться в управлении IT-проектами, применять накопленный опыт и осваивать профессиональные инструменты проектного менеджмента.</p>
+  </div>
+
+  <div class="cta">
+    <div class="cta-k">Контакты</div>
+    <div class="cta-h">Обсудим <em>ваш проект?</em></div>
+    <div class="cta-p">Открыт к удалённой полной занятости. Предпочитаемый способ связи — телефон; отвечаю быстро.</div>
+    <div class="cta-links">
+      <a href="tel:+375259610175">+375 (25) 961-01-75</a>
+      <a href="mailto:vania451n@gmail.com">vania451n@gmail.com</a>
+      <a href="https://easy-qr.uk/">easy-qr.uk</a>
+    </div>
+  </div>
+
+  <div class="pager"><span>Дидух Иван · Резюме</span><span>Онлайн: <a href="https://samikdsd.github.io/resume/">samikdsd.github.io/resume</a></span><span>2 / 2</span></div>
+</section>
+
+</body>
+</html>
