@@ -23,7 +23,7 @@
 <meta name="theme-color" content="#F7F4EE">
 <meta name="color-scheme" content="light">
 <meta name="author" content="Дидух Иван">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316181D'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23F7F4EE' stroke-width='3'/%3E%3Ccircle cx='46' cy='20' r='5' fill='%23C89B5A'/%3E%3C/svg%3E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/playfair-display-cyrillic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/playfair-display-cyrillic-500-italic.woff2" as="font" type="font/woff2" crossorigin>
@@ -266,8 +266,7 @@ a.c-v:hover{color:#B9C6FF;border-color:#B9C6FF}
 .c-d{grid-column:2;font-size:12.5px;color:var(--dark-meta);margin-top:-8px}
 .contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .qr-card{background:var(--card);color:var(--ink);border-radius:12px;padding:22px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.qr-card img{width:150px;height:150px;margin:0 auto;border:1px solid var(--line);border-radius:8px;padding:8px;opacity:0;transition:opacity .5s}
-.qr-card.ok img{opacity:1}
+.qr-card img{width:150px;height:150px;margin:0 auto;border:1px solid var(--line);border-radius:8px;padding:8px}
 .qr-card-t{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--meta);margin-bottom:14px}
 .qr-card-d{font-size:12.5px;color:var(--muted);margin-top:13px;line-height:1.55}
 .foot{margin-top:72px;padding-top:24px;border-top:1px solid var(--dark-line);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline}
@@ -669,7 +668,7 @@ body.pdf-busy{overflow:hidden}
       </div>
       <div class="qr-card rv" id="contactQrWrap" style="--d:.12s">
         <div class="qr-card-t">Визитка в один скан</div>
-        <img id="contactQr" alt="QR-код: ссылка на это резюме" width="150" height="150">
+        <img id="contactQr" src="assets/qr-resume.png" alt="QR-код: ссылка на это резюме" width="150" height="150">
         <p class="qr-card-d">Наведите камеру телефона — откроется эта страница. QR — моя стихия: я основатель Easy QR.</p>
       </div>
     </div>
@@ -707,7 +706,7 @@ body.pdf-busy{overflow:hidden}
           Быхов, Беларусь · 22 года (02.04.2004) · удалённо · полная занятость
         </div>
       </div>
-      <div class="p-qr"><img id="pdfQr" alt="" width="100" height="100"><div>Онлайн-версия резюме с живыми ссылками</div></div>
+      <div class="p-qr"><img id="pdfQr" src="assets/qr-resume.png" alt="" width="100" height="100"><div>Онлайн-версия резюме с живыми ссылками</div></div>
     </div>
     <div class="p-rule"></div><div class="p-rule2"></div>
     <div class="p-block">
